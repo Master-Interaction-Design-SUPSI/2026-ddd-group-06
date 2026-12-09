@@ -1,1 +1,16 @@
 name,source,file
+# Media for the abstract: download links and credits
+
+Download each file, rename it as shown, and upload it to the repo's `media/` folder.
+
+| Save as | What it shows | Download | Licence and credit |
+| --- | --- | --- | --- |
+| media/cooling-tower.jpg | Cooling tower on a data centre roof in Mesa, Arizona (near Chandler) | https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Data_center_cooling_tower.jpg/1280px-Data_center_cooling_tower.jpg | CC0, Rsparks3 / Wikimedia Commons |
+| media/server-hum.mp3 | 31 s recording of a running rack server (Supermicro X8DTU-F) | https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c3/Supermicro_Ambient_Sound.wav/Supermicro_Ambient_Sound.wav.mp3 | CC BY 4.0, Kent Madsen / Wikimedia Commons |
+| media/jet-overhead.mp3 | A jet airliner passing overhead, 1:40 | https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c3/Jet_airliner_overhead.ogg/Jet_airliner_overhead.ogg.mp3 | CC BY-SA 4.0, Jud McCranie / Wikimedia Commons |
+| media/vacuum-cleaner.mp3 | A vacuum cleaner switched on, 2:10 | https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7e/Het_aanstaan_van_een_stofzuiger_-_SoundCloud_-_Beeld_en_Geluid.ogg/Het_aanstaan_van_een_stofzuiger_-_SoundCloud_-_Beeld_en_Geluid.ogg.mp3 | CC BY-SA 3.0, Beeld en Geluid / Wikimedia Commons |
+| media/dowagiac.jpg | Downtown Dowagiac, Michigan | https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Dowagiac_Downtown.jpg/1280px-Dowagiac_Downtown.jpg | CC BY-SA 4.0, Chris Light / Wikimedia Commons |
+| media/data-centre-campus.jpg | Aerial view of data centres in Loudoun County, near Ashburn, Virginia | https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Data_centers_in_Ashburn.jpg/1280px-Data_centers_in_Ashburn.jpg | CC0, Theodore Christopher / Wikimedia Commons |
+| media/sound-level-meter.jpg | Sound level meter reading in dB(A) | https://upload.wikimedia.org/wikipedia/commons/a/ad/Integrating_Sound_Level_Meter_dB%28A%29_Br%C3%BCel_Kj%C3%A6r_2225.jpg | CC BY-SA 3.0, Alkarex / Wikimedia Commons |
+
+Each media.csv row links to the file's Commons page, which carries the full credit and licence, so a click on the media on the site opens it.
