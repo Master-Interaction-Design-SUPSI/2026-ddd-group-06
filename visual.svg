@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" role="img" aria-labelledby="title summary" font-family="Inter, Helvetica, Arial, sans-serif">
   <title id="title">How People Describe Data Centre Noise</title>
-  <desc id="summary">Start with a word in the middle. Trace its bands left to the noise source and right to the speaker group. Wider bands mean more mentions. Of 107 sources, 97 contribute 173 mentions. Microsoft appears alongside other voices in one report. The 35 sources using hum contribute 36 mentions because one includes two groups using that word.</desc>
+  <desc id="summary">Start with a word in the middle. Trace its bands left to the noise source and right to the speaker group. Wider bands indicate higher counts. Of 107 sources, 97 contribute 173 counts. Microsoft appears alongside other voices in one report. The 35 sources using hum contribute 36 counts because one includes two groups using that word.</desc>
   <g id="background">
     <rect x="0" y="0" width="1920" height="1080" fill="white" fill-opacity="1" />
   </g>
@@ -15,14 +15,14 @@
     <text x="48" y="88.992" font-size="14" font-weight="700" fill="#505864" text-anchor="start">Location, operator and equipment</text>
     <text x="476" y="88.992" font-size="14" font-weight="700" fill="#505864" text-anchor="end">Sources</text>
     <text x="805" y="88.992" font-size="14" font-weight="700" fill="#505864" text-anchor="start">Description</text>
-    <text x="1123" y="88.992" font-size="12" font-weight="700" fill="#505864" text-anchor="middle">Mentions</text>
+    <text x="1123" y="88.992" font-size="14" font-weight="700" fill="#505864" text-anchor="middle">Counts</text>
     <text x="1164" y="88.992" font-size="15" font-weight="700" fill="#39217E" text-anchor="middle">R</text>
     <text x="1196" y="88.992" font-size="15" font-weight="700" fill="#84143E" text-anchor="middle">J</text>
     <text x="1228" y="88.992" font-size="15" font-weight="700" fill="#714200" text-anchor="middle">I</text>
     <text x="1260" y="88.992" font-size="15" font-weight="700" fill="#003D36" text-anchor="middle">C</text>
     <text x="1567" y="88.992" font-size="14" font-weight="700" fill="#505864" text-anchor="start">Voice</text>
     <text x="1787" y="88.992" font-size="14" font-weight="700" fill="#505864" text-anchor="end">Sources</text>
-    <text x="1872" y="88.992" font-size="13" font-weight="700" fill="#505864" text-anchor="end">Mentions</text>
+    <text x="1872" y="88.992" font-size="14" font-weight="700" fill="#505864" text-anchor="end">Counts</text>
   </g>
   <g id="equipment-to-words">
     <path id="flow-0-0-0" d="M502,103.824 H502 C646.0,103.824 646.0,103.824 790,103.824 V149.7105 C646.0,149.7105 646.0,149.7105 502,149.7105 H502Z" fill="#257DE0" fill-opacity="0.55" />
@@ -138,7 +138,7 @@
   <g id="locations-0">
     <rect x="492" y="103.824" width="10" height="220.2552" fill="#257DE0" fill-opacity="0.927" />
     <text x="48" y="119.583" font-size="18" font-weight="700" fill="#161A22" text-anchor="start">Cooling</text>
-    <text x="476" y="119.583" font-size="14" font-weight="700" fill="#161A22" text-anchor="end">40 sources  ·  72 mentions</text>
+    <text x="476" y="119.583" font-size="14" font-weight="700" fill="#161A22" text-anchor="end">40 sources  ·  72 counts</text>
     <text x="48" y="142.758" font-size="15" font-weight="700" fill="#161A22" text-anchor="start">Dowagiac, Michigan, US</text>
     <text x="48" y="157.59" font-size="13.5" font-weight="400" fill="#505864" text-anchor="start">Hyperscale Data · cooling fans · AI + crypto</text>
     <text x="476" y="142.758" font-size="15" font-weight="700" fill="#161A22" text-anchor="end">13</text>
@@ -161,7 +161,7 @@
   <g id="locations-1">
     <rect x="492" y="361.53" width="10" height="100.9503" fill="#EF722B" fill-opacity="0.927" />
     <text x="48" y="377.289" font-size="18" font-weight="700" fill="#161A22" text-anchor="start">Power generators</text>
-    <text x="476" y="377.289" font-size="14" font-weight="700" fill="#161A22" text-anchor="end">18 sources  ·  33 mentions</text>
+    <text x="476" y="377.289" font-size="14" font-weight="700" fill="#161A22" text-anchor="end">18 sources  ·  33 counts</text>
     <text x="48" y="400.464" font-size="15" font-weight="700" fill="#161A22" text-anchor="start">Loudoun County and Northern Virginia, US</text>
     <text x="48" y="415.296" font-size="13.5" font-weight="400" fill="#505864" text-anchor="start">Sterling &amp; Leesburg · gas turbines, generators, fans</text>
     <text x="476" y="400.464" font-size="15" font-weight="700" fill="#161A22" text-anchor="end">7</text>
@@ -178,7 +178,7 @@
   <g id="locations-2">
     <rect x="492" y="556.2" width="10" height="73.4184" fill="#00AF8C" fill-opacity="0.927" />
     <text x="48" y="571.959" font-size="17" font-weight="700" fill="#161A22" text-anchor="start">Cooling + power generators</text>
-    <text x="476" y="571.959" font-size="14" font-weight="700" fill="#161A22" text-anchor="end">17 sources  ·  24 mentions</text>
+    <text x="476" y="571.959" font-size="14" font-weight="700" fill="#161A22" text-anchor="end">17 sources  ·  24 counts</text>
     <text x="48" y="595.134" font-size="15" font-weight="700" fill="#161A22" text-anchor="start">Clondalkin, Dublin, IE</text>
     <text x="48" y="609.966" font-size="13.5" font-weight="400" fill="#505864" text-anchor="start">Echelon DUB10 · under EPA investigation</text>
     <text x="476" y="595.134" font-size="15" font-weight="700" fill="#161A22" text-anchor="end">6</text>
@@ -195,7 +195,7 @@
   <g id="locations-3">
     <rect x="492" y="750.87" width="10" height="134.6004" fill="#ACB3BF" fill-opacity="0.927" />
     <text x="48" y="766.629" font-size="18" font-weight="700" fill="#161A22" text-anchor="start">Multiple locations</text>
-    <text x="476" y="766.629" font-size="14" font-weight="700" fill="#161A22" text-anchor="end">22 sources  ·  44 mentions</text>
+    <text x="476" y="766.629" font-size="14" font-weight="700" fill="#161A22" text-anchor="end">22 sources  ·  44 counts</text>
     <text x="48" y="791.658" font-size="14" font-weight="700" fill="#161A22" text-anchor="start">United States</text>
     <text x="161" y="791.658" font-size="13" font-weight="400" fill="#505864" text-anchor="start">Chicago, Fairfield County and other sites</text>
     <text x="476" y="791.658" font-size="15" font-weight="700" fill="#161A22" text-anchor="end">11</text>
@@ -500,10 +500,10 @@
     <rect x="587" y="950" width="1" height="74" fill="#C6CBD3" />
     <rect x="1193" y="950" width="1" height="74" fill="#C6CBD3" />
     <text x="48" y="968" fill="#161A22" font-size="18" font-weight="700" text-anchor="start">How to read</text>
-    <text x="615" y="968" fill="#161A22" font-size="18" font-weight="700" text-anchor="start">What counts as a mention?</text>
-    <text x="1221" y="968" fill="#161A22" font-size="18" font-weight="700" text-anchor="start">“Hum” appears in 35 sources and has 36 mentions</text>
+    <text x="615" y="968" fill="#161A22" font-size="18" font-weight="700" text-anchor="start">How we calculate counts</text>
+    <text x="1221" y="968" fill="#161A22" font-size="18" font-weight="700" text-anchor="start">Why “hum” has 36 counts across 35 sources</text>
     <text x="48" y="992" fill="#303844" font-size="15" font-weight="400" text-anchor="start">Choose a word in the middle. Follow its bands left to the noise</text>
-    <text x="48" y="1014" fill="#303844" font-size="15" font-weight="400" text-anchor="start">source and right to the speakers. Wider bands mean more mentions.</text>
+    <text x="48" y="1014" fill="#303844" font-size="15" font-weight="400" text-anchor="start">source and right to the speakers. Wider bands indicate higher counts.</text>
     <text x="615" y="992" fill="#303844" font-size="15" font-weight="400" text-anchor="start">Each description counts once per speaker group in a source.</text>
     <text x="615" y="1014" fill="#303844" font-size="15" font-weight="400" text-anchor="start">A resident using “hum”, “whine” and “buzz” in one article adds three.</text>
     <text x="1221" y="992" fill="#303844" font-size="15" font-weight="400" text-anchor="start">In one report, both Microsoft and a local authority use “hum”.</text>
@@ -512,7 +512,7 @@
     <text x="1533" y="1016" fill="#835000" font-size="15" font-weight="700" text-anchor="start">Institutions  5</text>
     <text x="1698" y="1016" fill="#00655C" font-size="15" font-weight="700" text-anchor="start">Corporations  1</text>
     <rect x="48" y="1035" width="1824" height="1" fill="#C6CBD3" />
-    <text x="48" y="1062" fill="#161A22" font-size="14" font-weight="700" text-anchor="start">107 sources collected  ·  97 with written descriptions  ·  173 mentions</text>
+    <text x="48" y="1062" fill="#161A22" font-size="14" font-weight="700" text-anchor="start">107 sources collected  ·  97 with written descriptions  ·  173 counts</text>
     <text x="960" y="1062" fill="#505864" font-size="14" font-weight="400" text-anchor="middle">2018–2026  ·  36 checked in full, 71 provisional</text>
     <text x="1872" y="1062" fill="#161A22" font-size="14" font-weight="700" text-anchor="end">Noyan and Alireza  ·  SUPSI MA Interaction Design  ·  2026</text>
   </g>
